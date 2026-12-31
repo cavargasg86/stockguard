@@ -25,6 +25,7 @@ Java, Spring Boot, PostgreSQL y Docker.
 
 - Las claves se guardan en un archivo .env que no se sube al repositorio.
 - Los datos son ficticios. Solo las descripciones de productos son reales.
+- La rama main está protegida: los cambios entran por pull request.
 
 ## Autor
 
